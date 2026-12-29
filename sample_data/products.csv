@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price,gst_percent
+1,Office chair,Furniture,6500,18
+2,Standing desk,Furniture,18500,18
+3,Laser printer,Electronics,12500,18
+4,Toner cartridge,Electronics,3200,18
+5,Business laptop,Electronics,58000,18
+6,27 inch monitor,Electronics,14500,18
+7,Wireless keyboard,Accessories,1800,18
+8,Wireless mouse,Accessories,900,18
+9,Notebook pack,Stationery,450,12
+10,Pen box,Stationery,250,12
+11,Laptop backpack,Accessories,2400,18
+12,Wi-Fi router,Electronics,3800,18

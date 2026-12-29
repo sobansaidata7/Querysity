@@ -1,0 +1,6 @@
+Revenue means quantity x unit_price x (1 - discount_percent / 100), before GST, for invoices whose payment_status is not 'Cancelled'. unit_price is in the products table.
+Outstanding amount means the revenue of invoices whose payment_status is 'Pending' or 'Overdue'.
+Our financial year runs from 1 April to 31 March. FY 2025-26 means 2025-04-01 to 2026-03-31.
+Net revenue means revenue minus the refund_amount in the returns table.
+Cancelled invoices are never counted as sales.
+Customer city and segment are in the customers table. Product category is in the products table.
